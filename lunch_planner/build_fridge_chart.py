@@ -17,15 +17,16 @@ HEADER_BG = HexColor("#8E3F1F")
 DARK = HexColor("#4A2511")
 LINE = HexColor("#B58A73")
 
-# (short, full, strong label color, light row tint)
+# One color throughout: copper labels, rows alternating two tints of the same peach
+DAY_COLOR = "#C0583A"
+ROW_TINTS = ("#FBE1D2", "#FDF0E7")
+# (short, full, label color, row tint)
 DAYS = [
-    ("MON", "Monday", "#E05A5A", "#FDE3E3"),
-    ("TUE", "Tuesday", "#F08A2C", "#FEEBD7"),
-    ("WED", "Wednesday", "#D4A017", "#FDF6D3"),
-    ("THU", "Thursday", "#5FA84E", "#E6F3E1"),
-    ("FRI", "Friday", "#2FA197", "#DDF2EF"),
-    ("SAT", "Saturday", "#4A86D4", "#E1ECFA"),
-    ("SUN", "Sunday", "#8E5CC8", "#EEE4F8"),
+    (short, full, DAY_COLOR, ROW_TINTS[i % 2])
+    for i, (short, full) in enumerate([
+        ("MON", "Monday"), ("TUE", "Tuesday"), ("WED", "Wednesday"), ("THU", "Thursday"),
+        ("FRI", "Friday"), ("SAT", "Saturday"), ("SUN", "Sunday"),
+    ])
 ]
 
 # column titles and widths (sum = page width - 2 margins)
@@ -136,7 +137,7 @@ def build(path):
     # Shopping list box
     y -= 12
     box_h = y - M
-    c.setFillColor(HexColor("#FFF6D6"))
+    c.setFillColor(HexColor(ROW_TINTS[1]))
     c.setStrokeColor(DARK)
     c.setLineWidth(1.2)
     c.roundRect(M, M, width, box_h, 8, stroke=1, fill=1)
