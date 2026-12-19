@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bedtime door card</title>
+<style>
+  @page { size: 5in 2in; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 5in; height: 2in; }
+  .card {
+    position: relative; box-sizing: border-box;
+    width: 5in; height: 2in; overflow: hidden;
+    background: radial-gradient(circle at 50% 50%, #34408a 0%, #232c66 55%, #161c45 100%);
+  }
+  .stars { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .cut { position: absolute; inset: 0.07in; border: 1.5px dashed rgba(220,225,255,.35); border-radius: 0.18in; }
+  .row {
+    position: absolute; inset: 0;
+    display: flex; justify-content: center; align-items: center; gap: 0.05in;
+  }
+  .tile {
+    width: 1.28in; height: 1.28in; border-radius: 0.24in; background: #fff;
+    box-shadow: 0 3px 0 rgba(0,0,0,.28), 0 6px 14px rgba(0,0,0,.3);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tile svg { width: 1.16in; height: 1.16in; }
+  .plus { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 22pt; font-weight: 900; color: #ffd76a; width: 0.28in; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <!-- tiny background stars -->
+  <svg class="stars" viewBox="0 0 500 200" preserveAspectRatio="none">
+    <g fill="#fff">
+      <circle cx="30" cy="30" r="1.2" opacity=".7"/><circle cx="72" cy="178" r="1" opacity=".6"/>
+      <circle cx="160" cy="18" r="1.1" opacity=".7"/><circle cx="182" cy="186" r="1.3" opacity=".5"/>
+      <circle cx="250" cy="12" r="1" opacity=".6"/><circle cx="318" cy="188" r="1.2" opacity=".7"/>
+      <circle cx="340" cy="16" r="1.3" opacity=".6"/><circle cx="430" cy="182" r="1" opacity=".7"/>
+      <circle cx="472" cy="26" r="1.2" opacity=".6"/><circle cx="12" cy="110" r="1" opacity=".5"/>
+      <circle cx="490" cy="100" r="1" opacity=".5"/>
+    </g>
+  </svg>
+  <div class="cut"></div>
+
+  <div class="row">
+    <!-- Tile 1: sleepy crescent moon -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="moon" cx="30%" cy="35%" r="75%">
+            <stop offset="0" stop-color="#fff3b0"/><stop offset=".6" stop-color="#ffd54f"/><stop offset="1" stop-color="#ffb300"/>
+          </radialGradient>
+          <mask id="crescent">
+            <rect width="120" height="120" fill="#fff"/>
+            <circle cx="76" cy="48" r="30" fill="#000"/>
+          </mask>
+          <path id="star" d="M0,-7 Q1.4,-1.4 7,0 Q1.4,1.4 0,7 Q-1.4,1.4 -7,0 Q-1.4,-1.4 0,-7 Z"/>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#e9e6ff"/>
+        <circle cx="58" cy="60" r="36" fill="url(#moon)" stroke="#f0a000" stroke-width="2.5" mask="url(#crescent)"/>
+        <!-- face: closed sleepy eye, blush, small smile -->
+        <path d="M30,55 Q35,60 40,55" fill="none" stroke="#5a3a00" stroke-width="2.6" stroke-linecap="round"/>
+        <ellipse cx="33" cy="65" rx="4.5" ry="2.8" fill="#ff6f61" opacity=".45"/>
+        <path d="M36,72 Q41,76 46,71" fill="none" stroke="#5a3a00" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- stars -->
+        <g fill="#ffc83d">
+          <use href="#star" transform="translate(82,44) scale(1.2)"/>
+          <use href="#star" transform="translate(96,72) scale(.8)"/>
+          <use href="#star" transform="translate(70,24) scale(.7)"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 2: cartoon bed -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b07a4f"/><stop offset="1" stop-color="#85532f"/>
+          </linearGradient>
+          <linearGradient id="blanket" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7b93ff"/><stop offset="1" stop-color="#4c63d9"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#e3efff"/>
+        <g transform="translate(0,-6)">
+        <!-- legs -->
+        <rect x="18" y="88" width="7" height="12" rx="2" fill="#6b4124"/>
+        <rect x="97" y="88" width="7" height="12" rx="2" fill="#6b4124"/>
+        <!-- headboard -->
+        <rect x="12" y="34" width="16" height="60" rx="7" fill="url(#wood)" stroke="#6b4124" stroke-width="2"/>
+        <circle cx="20" cy="44" r="2.2" fill="#6b4124" opacity=".5"/>
+        <!-- footboard -->
+        <rect x="96" y="56" width="13" height="38" rx="6" fill="url(#wood)" stroke="#6b4124" stroke-width="2"/>
+        <!-- frame -->
+        <rect x="24" y="76" width="76" height="13" rx="3" fill="url(#wood)" stroke="#6b4124" stroke-width="2"/>
+        <!-- mattress -->
+        <rect x="26" y="64" width="72" height="13" rx="5" fill="#fff" stroke="#c7cfe0" stroke-width="1.6"/>
+        <!-- pillow -->
+        <ellipse cx="40" cy="59" rx="13" ry="7.5" fill="#fff" stroke="#c7cfe0" stroke-width="1.8"/>
+        <!-- blanket with sleepy-bump -->
+        <path d="M50,75 L50,63 Q51,50 64,52 Q72,53 78,58 L98,60 L98,77 Q74,80 50,75 Z"
+              fill="url(#blanket)" stroke="#3a4fbf" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M50,64 Q60,67 70,64" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+        <g fill="#fff" opacity=".55">
+          <circle cx="62" cy="70" r="1.6"/><circle cx="74" cy="66" r="1.6"/>
+          <circle cx="86" cy="70" r="1.6"/><circle cx="90" cy="63" r="1.4"/>
+        </g>
+        </g>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 3: ZZZ -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="56" fill="#f1e8ff"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <!-- big Z -->
+          <polyline points="16,64 46,64 16,96 46,96" stroke="#2f2a8a" stroke-width="13"/>
+          <polyline points="16,64 46,64 16,96 46,96" stroke="#7c6cff" stroke-width="7"/>
+          <!-- medium Z -->
+          <polyline points="56,40 78,40 56,63 78,63" stroke="#2f2a8a" stroke-width="10.5"/>
+          <polyline points="56,40 78,40 56,63 78,63" stroke="#9a8cff" stroke-width="5.5"/>
+          <!-- small Z -->
+          <polyline points="88,20 104,20 88,36 104,36" stroke="#2f2a8a" stroke-width="8.5"/>
+          <polyline points="88,20 104,20 88,36 104,36" stroke="#b8adff" stroke-width="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+</body>
+</html>
