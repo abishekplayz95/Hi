@@ -12,14 +12,14 @@ from reportlab.pdfgen import canvas
 PAGE_W, PAGE_H = A4
 M = 24  # page margin
 
-TITLE_BG = HexColor("#C0583A")
-HEADER_BG = HexColor("#8E3F1F")
-DARK = HexColor("#4A2511")
-LINE = HexColor("#B58A73")
+TITLE_BG = HexColor("#4A9BD1")
+HEADER_BG = HexColor("#2E78B0")
+DARK = HexColor("#1F3F5C")
+LINE = HexColor("#8DB7D6")
 
-# One color throughout: copper labels, rows alternating two tints of the same peach
-DAY_COLOR = "#C0583A"
-ROW_TINTS = ("#FBE1D2", "#FDF0E7")
+# One color throughout: light-blue labels, rows alternating two tints of the same blue
+DAY_COLOR = "#4A9BD1"
+ROW_TINTS = ("#DCEEFA", "#EEF7FD")
 # (short, full, label color, row tint)
 DAYS = [
     (short, full, DAY_COLOR, ROW_TINTS[i % 2])
