@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Morning cardio door card</title>
+<title>5 AM walk door card</title>
 <style>
   @page { size: 5in 2in; margin: 0; }
   html, body { margin: 0; padding: 0; }
@@ -10,20 +10,20 @@
   .card {
     position: relative; box-sizing: border-box;
     width: 5in; height: 2in; overflow: hidden;
-    background: radial-gradient(circle at 50% 50%, #fff1e2 0%, #ffd2b8 55%, #ffad94 100%);
+    background: linear-gradient(180deg, #1d2358 0%, #3a3f8a 45%, #9b5b8e 78%, #f39a74 100%);
   }
-  .cut { position: absolute; inset: 0.07in; border: 1.5px dashed rgba(170,60,30,.35); border-radius: 0.18in; }
+  .cut { position: absolute; inset: 0.07in; border: 1.5px dashed rgba(255,235,220,.4); border-radius: 0.18in; }
   .row {
     position: absolute; inset: 0;
     display: flex; justify-content: center; align-items: center; gap: 0.04in;
   }
   .tile {
     width: 0.98in; height: 0.98in; border-radius: 0.2in; background: #fff;
-    box-shadow: 0 3px 0 rgba(170,60,30,.25), 0 6px 14px rgba(170,60,30,.18);
+    box-shadow: 0 3px 0 rgba(0,0,0,.25), 0 6px 14px rgba(0,0,0,.25);
     display: flex; align-items: center; justify-content: center;
   }
   .tile svg { width: 0.9in; height: 0.9in; }
-  .plus { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 17pt; font-weight: 900; color: #e0533a; width: 0.2in; text-align: center; }
+  .plus { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 17pt; font-weight: 900; color: #ffd27a; width: 0.2in; text-align: center; }
 </style>
 </head>
 <body>
@@ -31,36 +31,48 @@
   <div class="cut"></div>
 
   <div class="row">
-    <!-- Tile 1: early-morning sunrise -->
+    <!-- Tile 1: 5 AM, before sunrise -->
     <div class="tile">
       <svg viewBox="0 0 120 120">
         <defs>
           <clipPath id="disc"><circle cx="60" cy="60" r="56"/></clipPath>
           <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#8ec5ff"/><stop offset=".45" stop-color="#ffc2a8"/><stop offset="1" stop-color="#ff9a5c"/>
+            <stop offset="0" stop-color="#151b4a"/><stop offset=".55" stop-color="#33397f"/>
+            <stop offset=".82" stop-color="#a45a8c"/><stop offset="1" stop-color="#ff9e70"/>
           </linearGradient>
-          <radialGradient id="rsun" cx="50%" cy="40%" r="60%">
-            <stop offset="0" stop-color="#fff3a0"/><stop offset=".6" stop-color="#ffc93c"/><stop offset="1" stop-color="#ff9f1c"/>
-          </radialGradient>
+          <mask id="cres"><rect width="120" height="120" fill="#fff"/><circle cx="98" cy="22" r="8" fill="#000"/></mask>
         </defs>
         <g clip-path="url(#disc)">
           <rect width="120" height="120" fill="url(#sky)"/>
-          <!-- rays -->
-          <g stroke="#ffd25e" stroke-width="5" stroke-linecap="round">
-            <line x1="60" y1="36" x2="60" y2="24"/>
-            <line x1="36" y1="46" x2="28" y2="38"/><line x1="84" y1="46" x2="92" y2="38"/>
-            <line x1="26" y1="66" x2="14" y2="64"/><line x1="94" y1="66" x2="106" y2="64"/>
+          <!-- stars -->
+          <g fill="#fff">
+            <circle cx="24" cy="30" r="1.6"/><circle cx="40" cy="16" r="1.2"/><circle cx="62" cy="12" r="1.4"/>
+            <circle cx="16" cy="54" r="1.1"/><circle cx="104" cy="50" r="1.3"/><circle cx="78" cy="22" r="1"/>
           </g>
-          <circle cx="60" cy="72" r="26" fill="url(#rsun)" stroke="#f08c00" stroke-width="2.5"/>
-          <!-- hills -->
-          <path d="M0,78 Q30,64 62,78 T120,76 L120,120 L0,120 Z" fill="#6fcf7a"/>
-          <path d="M0,90 Q40,76 80,90 T140,86 L120,120 L0,120 Z" fill="#43a854"/>
-          <!-- little birds -->
-          <g fill="none" stroke="#5a4a6a" stroke-width="2" stroke-linecap="round">
-            <path d="M22,26 q4,-4 8,0 q4,-4 8,0"/><path d="M84,20 q3,-3 6,0 q3,-3 6,0"/>
-          </g>
+          <!-- fading crescent moon -->
+          <circle cx="92" cy="26" r="9" fill="#fff4c2" mask="url(#cres)"/>
+          <!-- dark horizon silhouette -->
+          <path d="M0,104 L14,104 L14,96 L22,96 L22,100 L34,100 L34,92 L42,92 L42,100 L78,100 L78,94 L88,94 L88,99 L100,99 L100,95 L108,95 L108,102 L120,102 L120,120 L0,120 Z" fill="#141838"/>
         </g>
-        <circle cx="60" cy="60" r="56" fill="none" stroke="#f3c7b0" stroke-width="2"/>
+        <!-- alarm clock at 5:00 -->
+        <g stroke-linejoin="round">
+          <line x1="46" y1="84" x2="40" y2="92" stroke="#7a1f1f" stroke-width="4" stroke-linecap="round"/>
+          <line x1="74" y1="84" x2="80" y2="92" stroke="#7a1f1f" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="42" cy="40" r="9" fill="#ff6b6b" stroke="#b83232" stroke-width="2.5"/>
+          <circle cx="78" cy="40" r="9" fill="#ff6b6b" stroke="#b83232" stroke-width="2.5"/>
+          <rect x="56" y="32" width="8" height="6" rx="2" fill="#b83232"/>
+          <circle cx="60" cy="63" r="26" fill="#ff6b6b" stroke="#b83232" stroke-width="3"/>
+          <circle cx="60" cy="63" r="20" fill="#fff"/>
+          <g stroke="#9aa3b5" stroke-width="2.4" stroke-linecap="round">
+            <line x1="60" y1="46" x2="60" y2="49"/><line x1="77" y1="63" x2="74" y2="63"/>
+            <line x1="60" y1="80" x2="60" y2="77"/><line x1="43" y1="63" x2="46" y2="63"/>
+          </g>
+          <!-- minute hand at 12, hour hand at 5 -->
+          <line x1="60" y1="63" x2="60" y2="48" stroke="#2b2f3a" stroke-width="3" stroke-linecap="round"/>
+          <line x1="60" y1="63" x2="66" y2="73.4" stroke="#2b2f3a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="60" cy="63" r="2.6" fill="#ff6b6b"/>
+        </g>
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#c9c6e6" stroke-width="2"/>
       </svg>
     </div>
 
