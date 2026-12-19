@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vitamin D door card</title>
+<style>
+  @page { size: 5in 3.5in; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 5in; height: 3.5in; font-family: "DejaVu Sans", Arial, sans-serif; }
+  .card {
+    position: relative; box-sizing: border-box;
+    width: 5in; height: 3.5in; overflow: hidden;
+    background: radial-gradient(circle at 50% 0%, #fff7d6 0%, #ffe9a8 45%, #ffd27a 100%);
+  }
+  .cut { position: absolute; inset: 0.07in; border: 1.5px dashed rgba(150,90,0,.35); border-radius: 0.18in; }
+  .top {
+    position: absolute; top: 0.34in; left: 0; right: 0; text-align: center;
+    font-weight: 800; letter-spacing: .14em; font-size: 11pt; color: #9a4f00;
+  }
+  .row {
+    position: absolute; top: 0.80in; left: 0; right: 0;
+    display: flex; justify-content: center; align-items: center; gap: 0.05in;
+  }
+  .tile {
+    width: 1.26in; height: 1.26in; border-radius: 0.24in; background: #fff;
+    box-shadow: 0 3px 0 rgba(160,90,0,.25), 0 6px 14px rgba(160,90,0,.18);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tile svg { width: 1.14in; height: 1.14in; }
+  .plus { font-size: 22pt; font-weight: 900; color: #c86a00; width: 0.28in; text-align: center; }
+  .caption {
+    position: absolute; bottom: 0.42in; left: 0; right: 0; text-align: center;
+    font-size: 13pt; font-weight: 800; color: #7a3d00;
+  }
+  .caption span { display: block; font-size: 8.5pt; font-weight: 600; color: #a8681f; margin-top: 3px; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="cut"></div>
+  <div class="top">GUESS THE HABIT</div>
+
+  <div class="row">
+    <!-- Tile 1: Vitamin D3 molecule, emoji style -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="c" cx="35%" cy="30%" r="70%">
+            <stop offset="0" stop-color="#8a96a8"/><stop offset="1" stop-color="#3a4250"/>
+          </radialGradient>
+          <radialGradient id="o" cx="35%" cy="30%" r="70%">
+            <stop offset="0" stop-color="#ff8a80"/><stop offset="1" stop-color="#d32f2f"/>
+          </radialGradient>
+          <radialGradient id="h" cx="35%" cy="30%" r="70%">
+            <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d3df"/>
+          </radialGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#fff4c4"/>
+        <g transform="translate(60,62) scale(0.8) translate(-58,-55)">
+        <!-- bonds -->
+        <g stroke="#5b6472" stroke-width="3.2" stroke-linecap="round" fill="none">
+          <!-- A ring -->
+          <polygon points="30,62 43,69.5 43,84.5 30,92 17,84.5 17,69.5"/>
+          <!-- =CH2 on top of A ring -->
+          <line x1="28" y1="62" x2="28" y2="49"/><line x1="32.5" y1="62" x2="32.5" y2="49"/>
+          <!-- OH -->
+          <line x1="17" y1="84.5" x2="8" y2="92"/>
+          <!-- triene linker -->
+          <line x1="43" y1="69.5" x2="54" y2="62"/>
+          <line x1="54" y1="62" x2="65" y2="69.5"/><line x1="55.5" y1="66.5" x2="64" y2="72.3"/>
+          <line x1="65" y1="69.5" x2="76" y2="62"/>
+          <!-- C ring -->
+          <polygon points="76,62 89,54.5 102,62 102,77 89,84.5 76,77"/>
+          <!-- D ring (5) fused on 89,54.5 - 102,62 -->
+          <polyline points="89,54.5 93,41 107,41 112,53 102,62"/>
+          <!-- side chain -->
+          <polyline points="107,41 114,30 108,20 115,10"/>
+        </g>
+        <!-- atoms -->
+        <g>
+          <circle cx="30" cy="62" r="4.6" fill="url(#c)"/><circle cx="43" cy="69.5" r="4.6" fill="url(#c)"/>
+          <circle cx="43" cy="84.5" r="4.6" fill="url(#c)"/><circle cx="30" cy="92" r="4.6" fill="url(#c)"/>
+          <circle cx="17" cy="84.5" r="4.6" fill="url(#c)"/><circle cx="17" cy="69.5" r="4.6" fill="url(#c)"/>
+          <circle cx="30" cy="48" r="4.6" fill="url(#c)"/>
+          <circle cx="54" cy="62" r="4.6" fill="url(#c)"/><circle cx="65" cy="69.5" r="4.6" fill="url(#c)"/>
+          <circle cx="76" cy="62" r="4.6" fill="url(#c)"/><circle cx="89" cy="54.5" r="4.6" fill="url(#c)"/>
+          <circle cx="102" cy="62" r="4.6" fill="url(#c)"/><circle cx="102" cy="77" r="4.6" fill="url(#c)"/>
+          <circle cx="89" cy="84.5" r="4.6" fill="url(#c)"/><circle cx="76" cy="77" r="4.6" fill="url(#c)"/>
+          <circle cx="93" cy="41" r="4.6" fill="url(#c)"/><circle cx="107" cy="41" r="4.6" fill="url(#c)"/>
+          <circle cx="112" cy="53" r="4.6" fill="url(#c)"/>
+          <circle cx="114" cy="30" r="4.6" fill="url(#c)"/><circle cx="108" cy="20" r="4.6" fill="url(#c)"/>
+          <circle cx="115" cy="10" r="4.6" fill="url(#c)"/>
+          <!-- O and H -->
+          <circle cx="8" cy="92" r="6" fill="url(#o)"/>
+          <circle cx="3" cy="99" r="3.6" fill="url(#h)" stroke="#9aa6b4" stroke-width=".8"/>
+        </g>
+        </g>
+        <!-- D3 badge -->
+        <g transform="translate(22,24)">
+          <circle r="15" fill="#ffb300" stroke="#e08a00" stroke-width="2.5"/>
+          <text x="-1" y="6.5" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="900"
+                font-size="18" fill="#fff">D</text>
+          <text x="8.5" y="10" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="900"
+                font-size="8" fill="#fff">3</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 2: cute mini orange sun -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="sun" cx="38%" cy="32%" r="70%">
+            <stop offset="0" stop-color="#ffd54f"/><stop offset=".55" stop-color="#ffa726"/><stop offset="1" stop-color="#f57c00"/>
+          </radialGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#e3f4ff"/>
+        <g transform="translate(60,60)" fill="#ff9800" stroke="#f57c00" stroke-width="2" stroke-linejoin="round">
+          <g id="ray"><path d="M-7,-34 Q0,-56 7,-34 Z"/></g>
+          <use href="#ray" transform="rotate(45)"/><use href="#ray" transform="rotate(90)"/>
+          <use href="#ray" transform="rotate(135)"/><use href="#ray" transform="rotate(180)"/>
+          <use href="#ray" transform="rotate(225)"/><use href="#ray" transform="rotate(270)"/>
+          <use href="#ray" transform="rotate(315)"/>
+        </g>
+        <circle cx="60" cy="60" r="35" fill="url(#sun)" stroke="#ef6c00" stroke-width="2.5"/>
+        <ellipse cx="47" cy="44" rx="9" ry="5" fill="#fff" opacity=".45" transform="rotate(-30 47 44)"/>
+        <!-- face -->
+        <ellipse cx="48" cy="58" rx="4" ry="5.5" fill="#4e2600"/>
+        <ellipse cx="72" cy="58" rx="4" ry="5.5" fill="#4e2600"/>
+        <circle cx="49.5" cy="56" r="1.5" fill="#fff"/><circle cx="73.5" cy="56" r="1.5" fill="#fff"/>
+        <ellipse cx="41" cy="69" rx="6" ry="3.5" fill="#ff5252" opacity=".45"/>
+        <ellipse cx="79" cy="69" rx="6" ry="3.5" fill="#ff5252" opacity=".45"/>
+        <path d="M50,69 Q60,80 70,69" fill="none" stroke="#4e2600" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 3: sunglasses -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3b3f4a"/><stop offset="1" stop-color="#0d0f14"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#ffe8ee"/>
+        <!-- arms -->
+        <path d="M8,50 L2,44" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+        <path d="M112,50 L118,44" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+        <!-- top bar -->
+        <path d="M6,48 Q60,40 114,48 L114,55 Q60,48 6,55 Z" fill="#111"/>
+        <!-- lenses -->
+        <path d="M9,52 L54,52 Q56,52 55,58 Q51,82 32,82 Q12,82 9,60 Z" fill="url(#lens)" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M111,52 L66,52 Q64,52 65,58 Q69,82 88,82 Q108,82 111,60 Z" fill="url(#lens)" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+        <!-- bridge -->
+        <path d="M54,56 Q60,51 66,56" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+        <!-- glints -->
+        <path d="M17,58 L27,58 L19,72 Z" fill="#fff" opacity=".55"/>
+        <path d="M74,58 L84,58 L76,72 Z" fill="#fff" opacity=".55"/>
+        <circle cx="45" cy="60" r="2" fill="#fff" opacity=".5"/>
+        <circle cx="102" cy="60" r="2" fill="#fff" opacity=".5"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="caption">Step outside &amp; soak up some sun!<span>DAILY VITAMIN D · SUNSHINE HABIT</span></div>
+</div>
+</body>
+</html>
