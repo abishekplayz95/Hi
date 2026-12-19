@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#5b8cff"/><stop offset=".6" stop-color="#3a5fd9"/><stop offset="1" stop-color="#2a3fa8"/>
+    </radialGradient>
+    <linearGradient id="pageL" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#e9e2cf"/><stop offset=".25" stop-color="#fffdf6"/><stop offset="1" stop-color="#fffaf0"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9e2cf"/><stop offset=".25" stop-color="#fffdf6"/><stop offset="1" stop-color="#fffaf0"/>
+    </linearGradient>
+    <path id="spark" d="M0,-9 Q1.8,-1.8 9,0 Q1.8,1.8 0,9 Q-1.8,1.8 -9,0 Q-1.8,-1.8 0,-9 Z"/>
+  </defs>
+
+  <!-- die-cut border -->
+  <circle cx="100" cy="100" r="98" fill="#ffffff" stroke="#d5d9e3" stroke-width="1"/>
+  <circle cx="100" cy="100" r="89" fill="url(#bg)"/>
+  <ellipse cx="72" cy="52" rx="34" ry="16" fill="#fff" opacity=".12" transform="rotate(-25 72 52)"/>
+
+  <!-- soft glow behind book -->
+  <circle cx="100" cy="104" r="62" fill="#ffffff" opacity=".08"/>
+
+  <!-- sparkles -->
+  <g fill="#ffd84d">
+    <use href="#spark" transform="translate(100,40) scale(1.1)"/>
+    <use href="#spark" transform="translate(58,52) scale(.75)"/>
+    <use href="#spark" transform="translate(142,52) scale(.75)"/>
+  </g>
+
+  <!-- book shadow -->
+  <ellipse cx="100" cy="156" rx="62" ry="6" fill="#1b2a78" opacity=".45"/>
+
+  <!-- cover -->
+  <path d="M100,152 Q70,139 30,145 L30,74 L38,72 L38,138 Q72,131 100,144 Q128,131 162,138 L162,72 L170,74 L170,145 Q130,139 100,152 Z"
+        fill="#ff7a45" stroke="#c94f1d" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- page stack (thickness) -->
+  <path d="M100,148 Q72,135 36,141 L36,74 L40,73 L40,136 Q72,130 100,143 Q128,130 160,136 L160,73 L164,74 L164,141 Q128,135 100,148 Z"
+        fill="#efe6cf" stroke="#c9b98f" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- open pages -->
+  <path d="M100,78 Q74,63 40,68 L40,136 Q72,130 100,143 Z" fill="url(#pageL)" stroke="#c9b98f" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M100,78 Q126,63 160,68 L160,136 Q128,130 100,143 Z" fill="url(#pageR)" stroke="#c9b98f" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- text lines -->
+  <g fill="none" stroke="#a9b6d6" stroke-width="2.6" stroke-linecap="round">
+    <path d="M50,84 Q72,81 92,89"/><path d="M50,96 Q72,93 92,101"/><path d="M50,108 Q72,105 92,113"/><path d="M50,120 Q68,118 82,123"/>
+    <path d="M108,89 Q128,81 150,84"/><path d="M108,101 Q128,93 150,96"/><path d="M108,113 Q128,105 150,108"/><path d="M118,123 Q132,118 150,120"/>
+  </g>
+  <!-- spine -->
+  <path d="M100,78 L100,143" stroke="#c9b98f" stroke-width="2"/>
+  <!-- bookmark ribbon -->
+  <path d="M110,76 L120,74 L120,160 L115,154 L110,160 Z" fill="#e63950" stroke="#a81f33" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Learning book stickers (A4 sheet)</title>
+<style>
+  @page { size: A4; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 210mm; height: 297mm; }
+  .sheet {
+    box-sizing: border-box; width: 210mm; height: 297mm; padding: 0.7in 0.5in;
+    display: flex; flex-direction: column; align-items: center; gap: 0.45in;
+  }
+  .row { display: flex; justify-content: center; gap: 0.35in; }
+  img { display: block; }
+  .l img { width: 3in; height: 3in; }   /* laptop */
+  .m img { width: 2in; height: 2in; }   /* laptop / tablet */
+  .s img { width: 1.5in; height: 1.5in; } /* phone back */
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="row l"><img src="sticker.svg"><img src="sticker.svg"></div>
+  <div class="row m"><img src="sticker.svg"><img src="sticker.svg"><img src="sticker.svg"></div>
+  <div class="row s"><img src="sticker.svg"><img src="sticker.svg"><img src="sticker.svg"><img src="sticker.svg"></div>
+</div>
+</body>
+</html>
