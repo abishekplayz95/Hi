@@ -4,41 +4,31 @@
 <meta charset="utf-8">
 <title>Vitamin D door card</title>
 <style>
-  @page { size: 5in 3.5in; margin: 0; }
+  @page { size: 5in 2in; margin: 0; }
   html, body { margin: 0; padding: 0; }
-  body { width: 5in; height: 3.5in; font-family: "DejaVu Sans", Arial, sans-serif; }
+  body { width: 5in; height: 2in; font-family: "DejaVu Sans", Arial, sans-serif; }
   .card {
     position: relative; box-sizing: border-box;
-    width: 5in; height: 3.5in; overflow: hidden;
-    background: radial-gradient(circle at 50% 0%, #fff7d6 0%, #ffe9a8 45%, #ffd27a 100%);
+    width: 5in; height: 2in; overflow: hidden;
+    background: radial-gradient(circle at 50% 50%, #fff7d6 0%, #ffe9a8 45%, #ffd27a 100%);
   }
   .cut { position: absolute; inset: 0.07in; border: 1.5px dashed rgba(150,90,0,.35); border-radius: 0.18in; }
-  .top {
-    position: absolute; top: 0.34in; left: 0; right: 0; text-align: center;
-    font-weight: 800; letter-spacing: .14em; font-size: 11pt; color: #9a4f00;
-  }
   .row {
-    position: absolute; top: 0.80in; left: 0; right: 0;
+    position: absolute; inset: 0;
     display: flex; justify-content: center; align-items: center; gap: 0.05in;
   }
   .tile {
-    width: 1.26in; height: 1.26in; border-radius: 0.24in; background: #fff;
+    width: 1.28in; height: 1.28in; border-radius: 0.24in; background: #fff;
     box-shadow: 0 3px 0 rgba(160,90,0,.25), 0 6px 14px rgba(160,90,0,.18);
     display: flex; align-items: center; justify-content: center;
   }
-  .tile svg { width: 1.14in; height: 1.14in; }
+  .tile svg { width: 1.16in; height: 1.16in; }
   .plus { font-size: 22pt; font-weight: 900; color: #c86a00; width: 0.28in; text-align: center; }
-  .caption {
-    position: absolute; bottom: 0.42in; left: 0; right: 0; text-align: center;
-    font-size: 13pt; font-weight: 800; color: #7a3d00;
-  }
-  .caption span { display: block; font-size: 8.5pt; font-weight: 600; color: #a8681f; margin-top: 3px; letter-spacing: .04em; }
 </style>
 </head>
 <body>
 <div class="card">
   <div class="cut"></div>
-  <div class="top">GUESS THE HABIT</div>
 
   <div class="row">
     <!-- Tile 1: Vitamin D3 molecule, emoji style -->
@@ -166,7 +156,6 @@
     </div>
   </div>
 
-  <div class="caption">Step outside &amp; soak up some sun!<span>DAILY VITAMIN D · SUNSHINE HABIT</span></div>
 </div>
 </body>
 </html>
