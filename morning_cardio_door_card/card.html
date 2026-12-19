@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Morning cardio door card</title>
+<style>
+  @page { size: 5in 2in; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 5in; height: 2in; }
+  .card {
+    position: relative; box-sizing: border-box;
+    width: 5in; height: 2in; overflow: hidden;
+    background: radial-gradient(circle at 50% 50%, #fff1e2 0%, #ffd2b8 55%, #ffad94 100%);
+  }
+  .cut { position: absolute; inset: 0.07in; border: 1.5px dashed rgba(170,60,30,.35); border-radius: 0.18in; }
+  .row {
+    position: absolute; inset: 0;
+    display: flex; justify-content: center; align-items: center; gap: 0.04in;
+  }
+  .tile {
+    width: 0.98in; height: 0.98in; border-radius: 0.2in; background: #fff;
+    box-shadow: 0 3px 0 rgba(170,60,30,.25), 0 6px 14px rgba(170,60,30,.18);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tile svg { width: 0.9in; height: 0.9in; }
+  .plus { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 17pt; font-weight: 900; color: #e0533a; width: 0.2in; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="cut"></div>
+
+  <div class="row">
+    <!-- Tile 1: early-morning sunrise -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <clipPath id="disc"><circle cx="60" cy="60" r="56"/></clipPath>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8ec5ff"/><stop offset=".45" stop-color="#ffc2a8"/><stop offset="1" stop-color="#ff9a5c"/>
+          </linearGradient>
+          <radialGradient id="rsun" cx="50%" cy="40%" r="60%">
+            <stop offset="0" stop-color="#fff3a0"/><stop offset=".6" stop-color="#ffc93c"/><stop offset="1" stop-color="#ff9f1c"/>
+          </radialGradient>
+        </defs>
+        <g clip-path="url(#disc)">
+          <rect width="120" height="120" fill="url(#sky)"/>
+          <!-- rays -->
+          <g stroke="#ffd25e" stroke-width="5" stroke-linecap="round">
+            <line x1="60" y1="36" x2="60" y2="24"/>
+            <line x1="36" y1="46" x2="28" y2="38"/><line x1="84" y1="46" x2="92" y2="38"/>
+            <line x1="26" y1="66" x2="14" y2="64"/><line x1="94" y1="66" x2="106" y2="64"/>
+          </g>
+          <circle cx="60" cy="72" r="26" fill="url(#rsun)" stroke="#f08c00" stroke-width="2.5"/>
+          <!-- hills -->
+          <path d="M0,78 Q30,64 62,78 T120,76 L120,120 L0,120 Z" fill="#6fcf7a"/>
+          <path d="M0,90 Q40,76 80,90 T140,86 L120,120 L0,120 Z" fill="#43a854"/>
+          <!-- little birds -->
+          <g fill="none" stroke="#5a4a6a" stroke-width="2" stroke-linecap="round">
+            <path d="M22,26 q4,-4 8,0 q4,-4 8,0"/><path d="M84,20 q3,-3 6,0 q3,-3 6,0"/>
+          </g>
+        </g>
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#f3c7b0" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 2: running person -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="56" fill="#e3f7ec"/>
+        <!-- speed lines -->
+        <g stroke="#9fb7c9" stroke-width="3.5" stroke-linecap="round">
+          <line x1="12" y1="44" x2="30" y2="44"/><line x1="8" y1="56" x2="28" y2="56"/><line x1="14" y1="68" x2="30" y2="68"/>
+        </g>
+        <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <!-- back arm & back leg (behind body) -->
+          <polyline points="62,42 49,49 42,60" stroke="#e8ac2a" stroke-width="7.5"/>
+          <polyline points="56,66 46,80 30,82" stroke="#e8ac2a" stroke-width="8.5"/>
+          <!-- shorts -->
+          <polyline points="50,74 56,64 68,72" stroke="#2f4fb5" stroke-width="12"/>
+          <!-- torso (shirt) -->
+          <line x1="64" y1="40" x2="57" y2="62" stroke="#ff5a5f" stroke-width="15"/>
+          <!-- front leg -->
+          <polyline points="58,66 74,75 68,94" stroke="#ffcc4d" stroke-width="8.5"/>
+          <!-- front arm -->
+          <polyline points="63,42 77,52 87,42" stroke="#ffcc4d" stroke-width="7.5"/>
+        </g>
+        <!-- shoes -->
+        <path d="M62,93 L76,93 Q80,93 80,98 L62,98 Z" fill="#2f4fb5" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M24,77 L32,77 Q36,78 35,84 L24,86 Z" fill="#2f4fb5" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- head -->
+        <circle cx="70" cy="26" r="10" fill="#ffcc4d" stroke="#e8ac2a" stroke-width="2"/>
+        <path d="M61,22 Q66,13 77,17 Q80,19 80,23 Q70,20 61,22 Z" fill="#5b3a1e"/>
+        <circle cx="75" cy="27" r="1.6" fill="#4a2a00"/>
+        <path d="M72,31 Q75,33 78,31" fill="none" stroke="#4a2a00" stroke-width="1.6" stroke-linecap="round"/>
+        <!-- sweat drop -->
+        <path d="M86,22 Q89,27 86,30 Q83,27 86,22 Z" fill="#6ec6ff"/>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 3: heart with heartbeat line -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="heart" cx="35%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#ff8a95"/><stop offset=".55" stop-color="#ff3b4e"/><stop offset="1" stop-color="#d0102a"/>
+          </radialGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#ffe6ea"/>
+        <path d="M60,100 C20,74 10,54 22,38 C34,22 54,26 60,42 C66,26 86,22 98,38 C110,54 100,74 60,100 Z"
+              fill="url(#heart)" stroke="#b30d24" stroke-width="2.5" stroke-linejoin="round"/>
+        <ellipse cx="36" cy="42" rx="8" ry="5" fill="#fff" opacity=".45" transform="rotate(-35 36 42)"/>
+        <polyline points="24,62 42,62 48,52 55,74 62,42 69,70 75,62 96,62"
+                  fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="plus">+</div>
+
+    <!-- Tile 4: flexed bicep -->
+    <div class="tile">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="arm" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffdb6e"/><stop offset="1" stop-color="#f4b400"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="#fff0d4"/>
+        <path d="M10,86 C18,84 24,80 30,72 C38,56 62,54 72,66 L74,48
+                 C64,40 64,18 80,12 C96,8 106,22 100,36 L104,62
+                 C110,80 106,96 94,102 C70,110 36,110 10,108 Z"
+              fill="url(#arm)" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/>
+        <!-- fist fingers -->
+        <g fill="none" stroke="#c98a00" stroke-width="2.4" stroke-linecap="round">
+          <path d="M72,24 Q80,21 90,23"/><path d="M71,33 Q81,31 92,33"/>
+          <!-- elbow crease -->
+          <path d="M76,74 Q82,82 92,82"/>
+        </g>
+        <!-- bicep shine -->
+        <ellipse cx="46" cy="66" rx="10" ry="4" fill="#fff" opacity=".5" transform="rotate(-18 46 62)"/>
+        <!-- power marks -->
+        <g stroke="#ff8a00" stroke-width="3.5" stroke-linecap="round">
+          <line x1="36" y1="48" x2="29" y2="38"/><line x1="50" y1="44" x2="50" y2="32"/><line x1="24" y1="58" x2="14" y2="52"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+</body>
+</html>
